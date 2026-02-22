@@ -1,0 +1,8 @@
+{
+    "title": "Data Platform AI Monitoring",
+    "panels": [
+     { "type":"graph", "title":"Partition Lag"},
+     { "type":"graph", "title":"Anomaly Rate"},
+     { "type":"graph", "title":"Remediation Triggered"}
+    ]
+   }

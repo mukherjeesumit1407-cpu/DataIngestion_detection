@@ -1,0 +1,14 @@
+langgraph
+langchain
+openai
+boto3
+psycopg2-binary
+psycopg2
+pandas
+numpy
+fastapi
+uvicorn
+python-dotenv
+prometheus-client
+opentelemetry-sdk
+requests
